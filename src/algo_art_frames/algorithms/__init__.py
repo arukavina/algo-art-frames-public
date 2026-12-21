@@ -24,6 +24,7 @@ from algo_art_frames.algorithms import (
     ray_tracing,
     rsa_encryption,
     singular_value_decomposition,
+    voronoi_diagram,
 )
 from algo_art_frames.algorithms.base import AlgorithmPlugin
 
@@ -46,6 +47,7 @@ _MODULES = (
     backpropagation,
     linear_congruential_generator,
     dbscan,
+    voronoi_diagram,
 )
 
 
