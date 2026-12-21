@@ -26,6 +26,7 @@ EXPECTED_SLUGS = {
     "backpropagation",
     "linear-congruential-generator",
     "dbscan",
+    "voronoi-diagram",
 }
 
 
